@@ -2,7 +2,7 @@
 
 Source: https://github.com/anthropics/skills
 Synced ref: main
-Synced commit: ca45fc496a3436251f191354091d557da31c15b5
+Synced commit: 6e83444ffacecd38b93d1be8381967de84a427f6
 
 This folder is a vendored copy of Anthropic's public Agent Skills repository content needed for Claude/agent workflows. Keep it isolated from the main app code and preserve upstream notices.
 
